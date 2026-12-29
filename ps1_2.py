@@ -12,7 +12,6 @@ scores = []
 
 for user in users:
     names.append(user["firstName"])
-    # using the numeric 'weight' field as a stand-in for test score
     scores.append(user["weight"])
 
 avg_score = sum(scores) / len(scores)

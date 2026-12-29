@@ -1,4 +1,3 @@
-# Anonymized/sanitized database schema and analytics query from our assessment platform
 import sqlite3
 
 SCHEMA_SQL = """
